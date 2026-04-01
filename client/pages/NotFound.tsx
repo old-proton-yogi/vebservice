@@ -1,5 +1,6 @@
-import { useLocation } from "react-router-dom";
+import { useLocation, Link } from "react-router-dom";
 import { useEffect } from "react";
+import Layout from "@/components/Layout";
 
 const NotFound = () => {
   const location = useLocation();
@@ -7,20 +8,28 @@ const NotFound = () => {
   useEffect(() => {
     console.error(
       "404 Error: User attempted to access non-existent route:",
-      location.pathname,
+      location.pathname
     );
   }, [location.pathname]);
 
   return (
-    <div className="min-h-screen flex items-center justify-center bg-gray-100">
-      <div className="text-center">
-        <h1 className="text-4xl font-bold mb-4">404</h1>
-        <p className="text-xl text-gray-600 mb-4">Oops! Page not found</p>
-        <a href="/" className="text-blue-500 hover:text-blue-700 underline">
-          Return to Home
-        </a>
+    <Layout>
+      <div className="min-h-screen flex items-center justify-center px-4">
+        <div className="text-center max-w-lg">
+          <div className="text-7xl font-bold text-accent mb-6">404</div>
+          <h1 className="text-4xl font-bold mb-4">Sidan kunde inte hittas</h1>
+          <p className="text-lg text-foreground/70 mb-8">
+            Sidan du letar efter finns inte. Det är möjligt att den har tagits bort eller att webbadressen är felaktig.
+          </p>
+          <Link
+            to="/"
+            className="inline-block px-8 py-3 bg-accent text-background font-medium rounded hover:opacity-90 transition-opacity"
+          >
+            Tillbaka till startsidan
+          </Link>
+        </div>
       </div>
-    </div>
+    </Layout>
   );
 };
 
