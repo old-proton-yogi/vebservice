@@ -2,98 +2,57 @@ import Layout from "@/components/Layout";
 
 export default function Portfolio() {
   const portfolioItems = [
-    {
-      title: "CV-projekt",
-      category: "Jobb & Karriär",
-      description: "Professionellt och modernt CV för högre position",
-      icon: "📋",
-    },
-    {
-      title: "LinkedIn-profil optimering",
-      category: "Jobb & Karriär",
-      description: "Kompletta LinkedIn-profil med tydlig positionering",
-      icon: "📱",
-    },
-    {
-      title: "Företagstexte",
-      category: "Copywriting",
-      description: "Engagerande texte för företagshemsida",
-      icon: "✍️",
-    },
-    {
-      title: "Moderna presentationer",
-      category: "Design",
-      description: "Visuellt imponerande presentationer för affärsrapport",
-      icon: "🎨",
-    },
-    {
-      title: "AI-genererade porträtt",
-      category: "AI-innehål",
-      description: "Professionella AI-porträtt för sociala medier",
-      icon: "🤖",
-    },
-    {
-      title: "Produktbeskrivning",
-      category: "Copywriting",
-      description: "SEO-optimerad produktbeskrivning för e-handel",
-      icon: "📦",
-    },
-    {
-      title: "E-postmallar",
-      category: "Copywriting",
-      description: "Professionella e-postmallar för företag",
-      icon: "📧",
-    },
-    {
-      title: "PDF-design",
-      category: "Design",
-      description: "Modernt och professionellt PDF-dokument",
-      icon: "📄",
-    },
-    {
-      title: "AI-illustrationer",
-      category: "AI-innehål",
-      description: "Unika AI-genererade illustrationer",
-      icon: "🎭",
-    },
+    { title: "CV-projekt", category: "Jobb & Karriär", icon: "📋" },
+    { title: "LinkedIn-profil", category: "Jobb & Karriär", icon: "📱" },
+    { title: "Företagstexter", category: "Copywriting", icon: "✍️" },
+    { title: "Presentationer", category: "Design", icon: "🎨" },
+    { title: "AI-porträtt", category: "AI-innehål", icon: "🤖" },
+    { title: "Produktbeskrivning", category: "Copywriting", icon: "📦" },
   ];
 
   return (
     <Layout>
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
-        <div className="space-y-16">
-          {/* Hero */}
-          <div className="text-center space-y-6">
-            <h1 className="text-5xl sm:text-6xl font-bold">Exempel på tidigare arbete</h1>
-            <p className="text-xl text-foreground/70 max-w-2xl mx-auto">
-              Se vad vi har skapat för våra kunder
+      <section className="py-20 px-12 bg-warm">
+        <div className="max-w-7xl mx-auto">
+          {/* Header */}
+          <div className="mb-16 text-center">
+            <div className="inline-block text-[11px] font-medium letter-spacing uppercase text-sage mb-4">
+              Portfolio
+            </div>
+            <h1 className="font-serif font-light text-char text-[64px] leading-tight mb-6">
+              Exempel på tidigare <em className="text-pine not-italic font-serif">arbete</em>
+            </h1>
+            <p className="text-[17px] font-light text-char leading-relaxed max-w-2xl mx-auto">
+              Se vad vi har skapat för våra nöjda kunder
             </p>
           </div>
 
           {/* Portfolio Grid */}
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
             {portfolioItems.map((item, idx) => (
               <div
                 key={idx}
-                className="bg-secondary border border-border rounded-lg overflow-hidden group hover:border-accent transition-colors"
+                className="group bg-cream border border-[rgba(26,58,46,0.11)] rounded-[18px] overflow-hidden hover:shadow-lg hover:border-pine transition-all duration-300 cursor-pointer"
               >
-                <div className="bg-muted h-48 flex items-center justify-center text-6xl group-hover:bg-muted/80 transition-colors">
+                {/* Image Placeholder */}
+                <div className="bg-gradient-to-br from-mist/40 to-sage/30 h-48 flex items-center justify-center text-5xl group-hover:from-mist/60 group-hover:to-sage/50 transition-colors">
                   {item.icon}
                 </div>
+
+                {/* Content */}
                 <div className="p-6">
-                  <p className="text-sm text-accent font-medium mb-2">
+                  <p className="text-[11px] font-medium letter-spacing uppercase text-sage mb-2">
                     {item.category}
                   </p>
-                  <h3 className="text-lg font-semibold mb-2">{item.title}</h3>
-                  <p className="text-foreground/60 text-sm">
-                    {item.description}
-                  </p>
+                  <h3 className="font-serif font-light text-char text-lg">
+                    {item.title}
+                  </h3>
                 </div>
               </div>
             ))}
           </div>
         </div>
-      </div>
+      </section>
     </Layout>
   );
 }

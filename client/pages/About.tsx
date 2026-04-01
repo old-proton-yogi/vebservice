@@ -3,61 +3,91 @@ import Layout from "@/components/Layout";
 export default function About() {
   return (
     <Layout>
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
-        <div className="space-y-16">
-          {/* Hero */}
-          <div className="text-center space-y-6">
-            <h1 className="text-5xl sm:text-6xl font-bold">Om VEBSERVICE</h1>
-            <p className="text-xl text-foreground/70 max-w-2xl mx-auto">
-              Vi är ett svenskt digitalt tjänsteföretag dedikerat till att leverera premium-kvalité
+      <section className="py-20 px-12 bg-warm">
+        <div className="max-w-7xl mx-auto">
+          {/* Header */}
+          <div className="mb-16">
+            <div className="inline-block text-[11px] font-medium letter-spacing uppercase text-sage mb-4">
+              Om oss
+            </div>
+            <h1 className="font-serif font-light text-char text-[64px] leading-tight mb-6">
+              VEBSERVICE - Din partner för <em className="text-pine not-italic font-serif">professionell framgång</em>
+            </h1>
+            <p className="text-[17px] font-light text-char leading-relaxed max-w-2xl">
+              Vi är ett svenskt digitalt tjänsteföretag dedikerat till att leverera premium-kvalité inom ett brett spektrum av tjänster.
             </p>
           </div>
 
-          {/* Company Story */}
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
-            <div className="space-y-6">
-              <h2 className="text-3xl font-bold">Vår historia</h2>
-              <div className="space-y-4 text-foreground/70 leading-relaxed">
-                <p>
-                  VEBSERVICE grundades med en vision att göra professionella tjänster tillgängliga för alla. Vi tror att högkvalitativ service inte behöver vara dyr, utan kan levereras effektivt och tillgängligt.
+          {/* Content Grid */}
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
+            <div className="space-y-8">
+              <div>
+                <h2 className="font-serif font-light text-char text-[28px] mb-4">Vår historia</h2>
+                <p className="text-[15px] font-light text-char leading-relaxed mb-4">
+                  VEBSERVICE grundades med en vision att göra professionella tjänster tillgängliga, prisvärd och högkvalitativ för alla. Vi tror att excellens inte behöver vara dyr, utan kan levereras effektivt och tillgängligt.
                 </p>
-                <p>
+                <p className="text-[15px] font-light text-char leading-relaxed">
                   Idag hjälper vi hundratals kunder att nå sina professionella mål, från CV-skrivning till innehållsskapande och AI-tjänster.
                 </p>
               </div>
+
+              <div>
+                <h2 className="font-serif font-light text-char text-[28px] mb-4">Vår mission</h2>
+                <p className="text-[15px] font-light text-char leading-relaxed">
+                  Vi kombinerar mänsklig expertis med modern teknik för att leverera resultat som överträffar dina förväntningar. All arbete utförs med noggrannhet och dedikation.
+                </p>
+              </div>
             </div>
-            <div className="bg-secondary border border-border rounded p-8">
-              <h3 className="text-2xl font-bold mb-6">Våra värden</h3>
-              <ul className="space-y-4">
-                <li className="flex gap-4">
-                  <span className="text-accent text-2xl">✓</span>
-                  <span>Kvalitet - Vi levererar alltid bästa möjliga resultat</span>
-                </li>
-                <li className="flex gap-4">
-                  <span className="text-accent text-2xl">✓</span>
-                  <span>Ärlighet - Transparenta priser och tydlig kommunikation</span>
-                </li>
-                <li className="flex gap-4">
-                  <span className="text-accent text-2xl">✓</span>
-                  <span>Snabbhet - Snabb leverans utan att kompromissa på kvalitet</span>
-                </li>
-                <li className="flex gap-4">
-                  <span className="text-accent text-2xl">✓</span>
-                  <span>Fokus - Vi lyssnar på dina behov och anpassar våra tjänster</span>
-                </li>
-              </ul>
+
+            {/* Values Cards */}
+            <div className="space-y-4">
+              {[
+                { title: "Kvalitet", emoji: "⭐", desc: "Vi levererar alltid bästa möjliga resultat utan kompromiss" },
+                { title: "Ärlighet", emoji: "✓", desc: "Transparenta priser och tydlig kommunikation från början" },
+                { title: "Snabbhet", emoji: "⚡", desc: "Snabb leverans utan att offra kvalitet" },
+                { title: "Fokus", emoji: "🎯", desc: "Vi lyssnar på dina behov och anpassar våra tjänster" },
+              ].map((value, idx) => (
+                <div
+                  key={idx}
+                  className="bg-cream border border-[rgba(26,58,46,0.11)] rounded-[18px] p-8 hover:border-pine transition-colors"
+                >
+                  <div className="flex items-start gap-4">
+                    <div className="text-[28px] flex-shrink-0">{value.emoji}</div>
+                    <div>
+                      <h3 className="font-serif font-light text-char text-lg mb-1">
+                        {value.title}
+                      </h3>
+                      <p className="text-[13px] font-light text-stone">
+                        {value.desc}
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              ))}
             </div>
           </div>
 
-          {/* Team Section */}
-          <div className="border-t border-border pt-16">
-            <h2 className="text-3xl font-bold mb-8">Vårt team</h2>
-            <p className="text-foreground/70 mb-8">
-              Vi är ett dedikerat team av professionella med lång erfarenhet inom sitt område.
-            </p>
+          {/* Stats */}
+          <div className="mt-20 grid grid-cols-2 md:grid-cols-4 gap-8 border-t border-[rgba(26,58,46,0.11)] pt-16">
+            <div>
+              <div className="font-serif font-light text-[34px] text-pine leading-tight mb-2">500+</div>
+              <div className="text-[13px] font-light text-stone">Nöjda kunder</div>
+            </div>
+            <div>
+              <div className="font-serif font-light text-[34px] text-pine leading-tight mb-2">1000+</div>
+              <div className="text-[13px] font-light text-stone">Projekt genomförda</div>
+            </div>
+            <div>
+              <div className="font-serif font-light text-[34px] text-pine leading-tight mb-2">99%</div>
+              <div className="text-[13px] font-light text-stone">Kundnöjdhet</div>
+            </div>
+            <div>
+              <div className="font-serif font-light text-[34px] text-pine leading-tight mb-2">24h</div>
+              <div className="text-[13px] font-light text-stone">Snabb respons</div>
+            </div>
           </div>
         </div>
-      </div>
+      </section>
     </Layout>
   );
 }

@@ -13,7 +13,23 @@ export default {
       },
     },
     extend: {
+      fontFamily: {
+        serif: ['Fraunces', 'Georgia', 'serif'],
+        sans: ['DM Sans', 'system-ui', 'sans-serif'],
+      },
       colors: {
+        pine: '#1a3a2e',
+        pinemid: '#2a5442',
+        pinelt: '#3d7a5e',
+        sage: '#7aab8a',
+        mist: '#c8dfd2',
+        cream: '#f7f4ee',
+        warm: '#fdfcf9',
+        gold: '#c8a96e',
+        goldlt: '#f0e4c4',
+        char: '#2c2c28',
+        stone: '#6b6b64',
+        ltstone: '#a8a89e',
         border: "hsl(var(--border))",
         input: "hsl(var(--input))",
         ring: "hsl(var(--ring))",

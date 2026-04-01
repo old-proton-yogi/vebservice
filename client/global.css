@@ -1,5 +1,5 @@
 /** @import must precede all other statements */
-@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,200;9..144,300;9..144,400;9..144,500;9..144,600&family=DM+Sans:wght@300;400;500;600;700&display=swap");
 
 @tailwind base;
 @tailwind components;
@@ -7,105 +7,146 @@
 
 @layer base {
   /**
-   * Tailwind CSS theme - VEBSERVICE Dark/Green theme
+   * Tailwind CSS theme - VEBSERVICE (prevfirst.netlify.app inspired)
    * tailwind.config.ts expects the following color variables to be expressed as HSL values.
    * A different format will require also updating the theme in tailwind.config.ts.
   */
   :root {
-    /* Dark theme as default */
-    --background: 0 0% 5.1%;
-    --foreground: 0 0% 98%;
+    /* Palette from prevfirst */
+    --pine: #1a3a2e;
+    --pinemid: #2a5442;
+    --pinelt: #3d7a5e;
+    --sage: #7aab8a;
+    --mist: #c8dfd2;
+    --cream: #f7f4ee;
+    --warm: #fdfcf9;
+    --gold: #c8a96e;
+    --goldlt: #f0e4c4;
+    --char: #2c2c28;
+    --stone: #6b6b64;
+    --ltstone: #a8a89e;
 
-    --card: 0 0% 10%;
-    --card-foreground: 0 0% 98%;
+    /* Tailwind color system */
+    --background: 0 0% 99%;
+    --foreground: 160 11% 17%;
 
-    --popover: 0 0% 10%;
-    --popover-foreground: 0 0% 98%;
+    --card: 0 0% 100%;
+    --card-foreground: 160 11% 17%;
 
-    --primary: 150 100% 50%;
-    --primary-foreground: 0 0% 5.1%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 160 11% 17%;
 
-    --secondary: 0 0% 15%;
-    --secondary-foreground: 0 0% 98%;
+    --primary: 160 24% 18%;
+    --primary-foreground: 0 0% 97%;
 
-    --muted: 0 0% 30%;
-    --muted-foreground: 0 0% 70%;
+    --secondary: 160 18% 80%;
+    --secondary-foreground: 160 24% 18%;
 
-    --accent: 150 100% 50%;
-    --accent-foreground: 0 0% 5.1%;
+    --muted: 160 15% 80%;
+    --muted-foreground: 160 8% 42%;
+
+    --accent: 160 24% 18%;
+    --accent-foreground: 0 0% 97%;
 
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 210 40% 98%;
 
-    --border: 0 0% 15%;
-    --input: 0 0% 15%;
-    --ring: 150 100% 50%;
+    --border: rgba(26, 58, 46, 0.11);
+    --input: 0 0% 95%;
+    --ring: 160 24% 18%;
 
     --radius: 0.5rem;
 
-    --sidebar-background: 0 0% 8%;
-    --sidebar-foreground: 0 0% 95%;
-    --sidebar-primary: 150 100% 50%;
-    --sidebar-primary-foreground: 0 0% 5.1%;
-    --sidebar-accent: 0 0% 15%;
-    --sidebar-accent-foreground: 0 0% 98%;
-    --sidebar-border: 0 0% 15%;
-    --sidebar-ring: 150 100% 50%;
+    --sidebar-background: 0 0% 99%;
+    --sidebar-foreground: 160 11% 17%;
+    --sidebar-primary: 160 24% 18%;
+    --sidebar-primary-foreground: 0 0% 97%;
+    --sidebar-accent: 160 18% 80%;
+    --sidebar-accent-foreground: 160 11% 17%;
+    --sidebar-border: rgba(26, 58, 46, 0.11);
+    --sidebar-ring: 160 24% 18%;
   }
 
   .dark {
-    --background: 0 0% 5.1%;
-    --foreground: 0 0% 98%;
+    --background: 0 0% 99%;
+    --foreground: 160 11% 17%;
 
-    --card: 0 0% 10%;
-    --card-foreground: 0 0% 98%;
+    --card: 0 0% 100%;
+    --card-foreground: 160 11% 17%;
 
-    --popover: 0 0% 10%;
-    --popover-foreground: 0 0% 98%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 160 11% 17%;
 
-    --primary: 150 100% 50%;
-    --primary-foreground: 0 0% 5.1%;
+    --primary: 160 24% 18%;
+    --primary-foreground: 0 0% 97%;
 
-    --secondary: 0 0% 15%;
-    --secondary-foreground: 0 0% 98%;
+    --secondary: 160 18% 80%;
+    --secondary-foreground: 160 24% 18%;
 
-    --muted: 0 0% 30%;
-    --muted-foreground: 0 0% 70%;
+    --muted: 160 15% 80%;
+    --muted-foreground: 160 8% 42%;
 
-    --accent: 150 100% 50%;
-    --accent-foreground: 0 0% 5.1%;
+    --accent: 160 24% 18%;
+    --accent-foreground: 0 0% 97%;
 
     --destructive: 0 62.8% 30.6%;
     --destructive-foreground: 210 40% 98%;
 
-    --border: 0 0% 15%;
-    --input: 0 0% 15%;
-    --ring: 150 100% 50%;
-    --sidebar-background: 0 0% 8%;
-    --sidebar-foreground: 0 0% 95%;
-    --sidebar-primary: 150 100% 50%;
-    --sidebar-primary-foreground: 0 0% 5.1%;
-    --sidebar-accent: 0 0% 15%;
-    --sidebar-accent-foreground: 0 0% 98%;
-    --sidebar-border: 0 0% 15%;
-    --sidebar-ring: 150 100% 50%;
+    --border: rgba(26, 58, 46, 0.11);
+    --input: 0 0% 95%;
+    --ring: 160 24% 18%;
+    --sidebar-background: 0 0% 99%;
+    --sidebar-foreground: 160 11% 17%;
+    --sidebar-primary: 160 24% 18%;
+    --sidebar-primary-foreground: 0 0% 97%;
+    --sidebar-accent: 160 18% 80%;
+    --sidebar-accent-foreground: 160 11% 17%;
+    --sidebar-border: rgba(26, 58, 46, 0.11);
+    --sidebar-ring: 160 24% 18%;
   }
 }
 
 @layer base {
   html {
-    color-scheme: dark;
+    scroll-behavior: smooth;
   }
 
   * {
     @apply border-border;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
   }
 
   body {
     @apply bg-background text-foreground;
+    font-family: 'DM Sans', system-ui, sans-serif;
+    line-height: 1.6;
+    overflow-x: hidden;
   }
 
-  :where(p, span, li, h1, h2, h3, h4, h5, h6, a, button, label, td, th) {
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Fraunces', Georgia, serif;
+    font-weight: 200;
+    letter-spacing: -0.02em;
+  }
+
+  h1 {
+    font-size: clamp(36px, 5vw, 64px);
+    line-height: 1.07;
+  }
+
+  h2 {
+    font-size: clamp(26px, 3.5vw, 48px);
+    line-height: 1.1;
+  }
+
+  h3 {
+    font-size: 22px;
+    font-weight: 300;
+  }
+
+  :where(p, span, li, a, button, label, td, th) {
     overflow-wrap: anywhere;
     word-break: break-word;
   }

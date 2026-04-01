@@ -41,51 +41,42 @@ export default function Pricing() {
         { name: "AI-illustrationer", price: "199-399 kr" },
       ],
     },
-    {
-      category: "Dokument & Filhantering",
-      items: [
-        { name: "PDF → Word konvertering", price: "99-299 kr" },
-        { name: "Word → PDF konvertering", price: "99-199 kr" },
-        { name: "Dokumentformatering", price: "99-299 kr" },
-        { name: "Dokumentrensning", price: "99-199 kr" },
-      ],
-    },
-    {
-      category: "Småföretagstjänster",
-      items: [
-        { name: "Sociala medier-paket (10 inlägg)", price: "499 kr" },
-        { name: "Produktbeskrivningar för e-handel", price: "399 kr" },
-        { name: "Företagsprofil (PDF)", price: "299 kr" },
-        { name: "Enkla hemsidor", price: "1499 kr" },
-      ],
-    },
   ];
 
   return (
     <Layout>
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
-        <div className="space-y-16">
-          {/* Hero */}
-          <div className="text-center space-y-6">
-            <h1 className="text-5xl sm:text-6xl font-bold">Prislista</h1>
-            <p className="text-xl text-foreground/70 max-w-2xl mx-auto">
-              Transparenta priser för alla våra tjänster
+      <section className="py-20 px-12 bg-warm">
+        <div className="max-w-7xl mx-auto">
+          {/* Header */}
+          <div className="mb-16 text-center">
+            <div className="inline-block text-[11px] font-medium letter-spacing uppercase text-sage mb-4">
+              Prislista
+            </div>
+            <h1 className="font-serif font-light text-char text-[64px] leading-tight mb-6 max-w-4xl mx-auto">
+              Transparenta priser för <em className="text-pine not-italic font-serif">all</em> tjänster
+            </h1>
+            <p className="text-[17px] font-light text-char leading-relaxed max-w-2xl mx-auto">
+              Alla priser är exklusive moms. Express-tjänster tillkommer +100 kr.
             </p>
           </div>
 
-          {/* Price Tables */}
-          <div className="space-y-12">
+          {/* Pricing Tables */}
+          <div className="space-y-16">
             {pricingTiers.map((tier, tierIdx) => (
               <div key={tierIdx}>
-                <h2 className="text-2xl font-bold mb-6">{tier.category}</h2>
+                <h2 className="font-serif font-light text-char text-[28px] mb-6">
+                  {tier.category}
+                </h2>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                   {tier.items.map((item, itemIdx) => (
                     <div
                       key={itemIdx}
-                      className="bg-secondary border border-border p-4 rounded flex justify-between items-center hover:border-accent transition-colors"
+                      className="bg-cream border border-[rgba(26,58,46,0.11)] rounded-[14px] p-6 hover:border-pine transition-colors flex justify-between items-center"
                     >
-                      <span className="text-foreground/80">{item.name}</span>
-                      <span className="text-accent font-bold text-lg">
+                      <span className="text-[14px] font-light text-char">
+                        {item.name}
+                      </span>
+                      <span className="font-serif font-light text-[22px] text-pine">
                         {item.price}
                       </span>
                     </div>
@@ -95,14 +86,14 @@ export default function Pricing() {
             ))}
           </div>
 
-          {/* Note */}
-          <div className="bg-secondary border border-border rounded-lg p-8 text-center">
-            <p className="text-foreground/70">
-              Alla priser är exklusive moms. Express-tjänster tillkommer +100 kr. Kontakta oss för anpassade paket och volymdiskonter.
+          {/* Info Note */}
+          <div className="mt-16 bg-mist/30 border border-mist rounded-[18px] p-8 text-center">
+            <p className="text-[15px] font-light text-char">
+              Kontakta oss för anpassade paket och volymdiskonter. Vi är flexibla och kan ofta hitta en lösning som passar dina behov.
             </p>
           </div>
         </div>
-      </div>
+      </section>
     </Layout>
   );
 }
