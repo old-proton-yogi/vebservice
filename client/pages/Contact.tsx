@@ -12,9 +12,7 @@ export default function Contact() {
   const [submitted, setSubmitted] = useState(false);
 
   const handleChange = (
-    e: React.ChangeEvent<
-      HTMLInputElement | HTMLTextAreaElement
-    >
+    e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>
   ) => {
     const { name, value } = e.target;
     setFormData((prev) => ({ ...prev, [name]: value }));
@@ -30,13 +28,18 @@ export default function Contact() {
 
   return (
     <Layout>
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
-        <div className="space-y-16">
-          {/* Hero */}
-          <div className="text-center space-y-6">
-            <h1 className="text-5xl sm:text-6xl font-bold">Kontakt</h1>
-            <p className="text-xl text-foreground/70 max-w-2xl mx-auto">
-              Vi är här för att svara på dina frågor
+      <section className="py-20 px-12 bg-warm">
+        <div className="max-w-7xl mx-auto">
+          {/* Header */}
+          <div className="text-center mb-16">
+            <div className="inline-block text-[11px] font-medium letter-spacing uppercase text-sage mb-4">
+              Kontakt
+            </div>
+            <h1 className="font-serif font-light text-char text-[64px] leading-tight mb-6">
+              Vi är här för <em className="text-pine not-italic font-serif">dig</em>
+            </h1>
+            <p className="text-[17px] font-light text-char leading-relaxed max-w-2xl mx-auto">
+              Kontakta oss med dina frågor och vi svarar snart
             </p>
           </div>
 
@@ -44,8 +47,8 @@ export default function Contact() {
             {/* Contact Form */}
             <div className="lg:col-span-2">
               {submitted && (
-                <div className="mb-6 bg-accent/10 border border-accent rounded-lg p-6 text-center">
-                  <p className="text-accent font-semibold">
+                <div className="mb-6 bg-mist/30 border border-mist rounded-[14px] p-6 text-center">
+                  <p className="text-[15px] font-light text-char">
                     Tack för ditt meddelande! Vi svarar snart.
                   </p>
                 </div>
@@ -54,7 +57,7 @@ export default function Contact() {
               <form onSubmit={handleSubmit} className="space-y-6">
                 {/* Name */}
                 <div>
-                  <label className="block text-sm font-medium mb-2">
+                  <label className="block text-[13px] font-medium text-char mb-3">
                     Namn *
                   </label>
                   <input
@@ -63,14 +66,14 @@ export default function Contact() {
                     value={formData.name}
                     onChange={handleChange}
                     required
-                    className="w-full px-4 py-3 bg-secondary border border-border rounded focus:outline-none focus:border-accent transition-colors"
+                    className="w-full px-4 py-3 bg-cream border border-[rgba(26,58,46,0.11)] rounded-[10px] text-char focus:outline-none focus:border-pine transition-colors font-light"
                     placeholder="Ditt namn"
                   />
                 </div>
 
                 {/* Email */}
                 <div>
-                  <label className="block text-sm font-medium mb-2">
+                  <label className="block text-[13px] font-medium text-char mb-3">
                     E-post *
                   </label>
                   <input
@@ -79,14 +82,14 @@ export default function Contact() {
                     value={formData.email}
                     onChange={handleChange}
                     required
-                    className="w-full px-4 py-3 bg-secondary border border-border rounded focus:outline-none focus:border-accent transition-colors"
+                    className="w-full px-4 py-3 bg-cream border border-[rgba(26,58,46,0.11)] rounded-[10px] text-char focus:outline-none focus:border-pine transition-colors font-light"
                     placeholder="din.email@exempel.se"
                   />
                 </div>
 
                 {/* Subject */}
                 <div>
-                  <label className="block text-sm font-medium mb-2">
+                  <label className="block text-[13px] font-medium text-char mb-3">
                     Ämne *
                   </label>
                   <input
@@ -95,14 +98,14 @@ export default function Contact() {
                     value={formData.subject}
                     onChange={handleChange}
                     required
-                    className="w-full px-4 py-3 bg-secondary border border-border rounded focus:outline-none focus:border-accent transition-colors"
+                    className="w-full px-4 py-3 bg-cream border border-[rgba(26,58,46,0.11)] rounded-[10px] text-char focus:outline-none focus:border-pine transition-colors font-light"
                     placeholder="Vad gäller meddelandet?"
                   />
                 </div>
 
                 {/* Message */}
                 <div>
-                  <label className="block text-sm font-medium mb-2">
+                  <label className="block text-[13px] font-medium text-char mb-3">
                     Meddelande *
                   </label>
                   <textarea
@@ -111,7 +114,7 @@ export default function Contact() {
                     onChange={handleChange}
                     required
                     rows={6}
-                    className="w-full px-4 py-3 bg-secondary border border-border rounded focus:outline-none focus:border-accent transition-colors resize-none"
+                    className="w-full px-4 py-3 bg-cream border border-[rgba(26,58,46,0.11)] rounded-[10px] text-char focus:outline-none focus:border-pine transition-colors resize-none font-light"
                     placeholder="Skriv ditt meddelande här..."
                   />
                 </div>
@@ -119,7 +122,7 @@ export default function Contact() {
                 {/* Submit Button */}
                 <button
                   type="submit"
-                  className="w-full px-6 py-3 bg-accent text-background font-semibold rounded hover:opacity-90 transition-opacity"
+                  className="w-full px-6 py-3.25 bg-pine text-cream font-medium rounded-full hover:opacity-90 transition-opacity text-[14px]"
                 >
                   Skicka meddelande
                 </button>
@@ -127,59 +130,67 @@ export default function Contact() {
             </div>
 
             {/* Contact Info */}
-            <div className="space-y-8">
+            <div className="space-y-6">
               {/* Email */}
-              <div className="bg-secondary border border-border p-6 rounded">
-                <h3 className="text-lg font-semibold mb-4">E-post</h3>
+              <div className="bg-cream border border-[rgba(26,58,46,0.11)] rounded-[14px] p-6 hover:border-pine transition-colors">
+                <p className="text-[11px] font-medium letter-spacing uppercase text-sage mb-3">
+                  E-post
+                </p>
                 <a
                   href="mailto:info@vebservice.se"
-                  className="text-accent hover:underline break-all"
+                  className="text-pine hover:text-pinemid transition-colors break-all font-light text-[15px]"
                 >
                   info@vebservice.se
                 </a>
               </div>
 
               {/* Phone */}
-              <div className="bg-secondary border border-border p-6 rounded">
-                <h3 className="text-lg font-semibold mb-4">Telefon</h3>
+              <div className="bg-cream border border-[rgba(26,58,46,0.11)] rounded-[14px] p-6 hover:border-pine transition-colors">
+                <p className="text-[11px] font-medium letter-spacing uppercase text-sage mb-3">
+                  Telefon
+                </p>
                 <a
                   href="tel:+46701234567"
-                  className="text-accent hover:underline"
+                  className="text-pine hover:text-pinemid transition-colors font-light text-[15px] block mb-3"
                 >
                   +46 (0)70 123 45 67
                 </a>
-                <p className="text-sm text-foreground/60 mt-3">
+                <p className="text-[13px] font-light text-stone">
                   Vardagar 09:00 - 17:00
                 </p>
               </div>
 
               {/* Social Media */}
-              <div className="bg-secondary border border-border p-6 rounded">
-                <h3 className="text-lg font-semibold mb-4">Sociala medier</h3>
-                <div className="space-y-3">
+              <div className="bg-cream border border-[rgba(26,58,46,0.11)] rounded-[14px] p-6 hover:border-pine transition-colors">
+                <p className="text-[11px] font-medium letter-spacing uppercase text-sage mb-3">
+                  Sociala medier
+                </p>
+                <div className="space-y-2">
                   <a
                     href="https://instagram.com"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="block text-accent hover:underline"
+                    className="block text-pine hover:text-pinemid transition-colors text-[14px] font-light"
                   >
-                    Instagram
+                    Instagram →
                   </a>
                   <a
                     href="https://linkedin.com"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="block text-accent hover:underline"
+                    className="block text-pine hover:text-pinemid transition-colors text-[14px] font-light"
                   >
-                    LinkedIn
+                    LinkedIn →
                   </a>
                 </div>
               </div>
 
               {/* Hours */}
-              <div className="bg-secondary border border-border p-6 rounded">
-                <h3 className="text-lg font-semibold mb-4">Öppettider</h3>
-                <div className="space-y-2 text-sm">
+              <div className="bg-cream border border-[rgba(26,58,46,0.11)] rounded-[14px] p-6 hover:border-pine transition-colors">
+                <p className="text-[11px] font-medium letter-spacing uppercase text-sage mb-3">
+                  Öppettider
+                </p>
+                <div className="space-y-2 text-[14px] font-light text-char">
                   <p>
                     <span className="font-medium">Mån-Fre:</span> 09:00 - 17:00
                   </p>
@@ -191,7 +202,7 @@ export default function Contact() {
             </div>
           </div>
         </div>
-      </div>
+      </section>
     </Layout>
   );
 }

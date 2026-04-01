@@ -31,30 +31,35 @@ export default function Order() {
 
   return (
     <Layout>
-      <div className="max-w-2xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
-        <div className="space-y-12">
-          {/* Hero */}
-          <div className="text-center space-y-6">
-            <h1 className="text-5xl sm:text-6xl font-bold">Beställ nu</h1>
-            <p className="text-xl text-foreground/70">
-              Fyll i formuläret nedan för att komma igång med din beställning
+      <section className="py-20 px-12 bg-warm">
+        <div className="max-w-2xl mx-auto">
+          {/* Header */}
+          <div className="text-center mb-16">
+            <div className="inline-block text-[11px] font-medium letter-spacing uppercase text-sage mb-4">
+              Beställning
+            </div>
+            <h1 className="font-serif font-light text-char text-[64px] leading-tight mb-6">
+              Starta din <em className="text-pine not-italic font-serif">beställning</em>
+            </h1>
+            <p className="text-[17px] font-light text-char leading-relaxed">
+              Fyll i formuläret för att komma igång. Vi kontaktar dig snart.
             </p>
           </div>
 
           {/* Success Message */}
           {submitted && (
-            <div className="bg-accent/10 border border-accent rounded-lg p-6 text-center">
-              <p className="text-accent font-semibold">
+            <div className="bg-mist/30 border border-mist rounded-[14px] p-6 text-center mb-8">
+              <p className="text-[15px] font-light text-char">
                 Tack för din beställning! Vi kontaktar dig inom 24 timmar.
               </p>
             </div>
           )}
 
           {/* Form */}
-          <form onSubmit={handleSubmit} className="space-y-6">
+          <form onSubmit={handleSubmit} className="space-y-6 mb-12">
             {/* Name */}
             <div>
-              <label className="block text-sm font-medium mb-2">
+              <label className="block text-[13px] font-medium text-char mb-3">
                 Namn *
               </label>
               <input
@@ -63,14 +68,14 @@ export default function Order() {
                 value={formData.name}
                 onChange={handleChange}
                 required
-                className="w-full px-4 py-3 bg-secondary border border-border rounded focus:outline-none focus:border-accent transition-colors"
+                className="w-full px-4 py-3 bg-cream border border-[rgba(26,58,46,0.11)] rounded-[10px] text-char focus:outline-none focus:border-pine transition-colors font-light"
                 placeholder="Ditt namn"
               />
             </div>
 
             {/* Email */}
             <div>
-              <label className="block text-sm font-medium mb-2">
+              <label className="block text-[13px] font-medium text-char mb-3">
                 E-post *
               </label>
               <input
@@ -79,14 +84,14 @@ export default function Order() {
                 value={formData.email}
                 onChange={handleChange}
                 required
-                className="w-full px-4 py-3 bg-secondary border border-border rounded focus:outline-none focus:border-accent transition-colors"
+                className="w-full px-4 py-3 bg-cream border border-[rgba(26,58,46,0.11)] rounded-[10px] text-char focus:outline-none focus:border-pine transition-colors font-light"
                 placeholder="din.email@exempel.se"
               />
             </div>
 
             {/* Phone */}
             <div>
-              <label className="block text-sm font-medium mb-2">
+              <label className="block text-[13px] font-medium text-char mb-3">
                 Telefon
               </label>
               <input
@@ -94,14 +99,14 @@ export default function Order() {
                 name="phone"
                 value={formData.phone}
                 onChange={handleChange}
-                className="w-full px-4 py-3 bg-secondary border border-border rounded focus:outline-none focus:border-accent transition-colors"
+                className="w-full px-4 py-3 bg-cream border border-[rgba(26,58,46,0.11)] rounded-[10px] text-char focus:outline-none focus:border-pine transition-colors font-light"
                 placeholder="+46 (0)70 123 45 67"
               />
             </div>
 
             {/* Service Selection */}
             <div>
-              <label className="block text-sm font-medium mb-2">
+              <label className="block text-[13px] font-medium text-char mb-3">
                 Välj tjänst *
               </label>
               <select
@@ -109,43 +114,28 @@ export default function Order() {
                 value={formData.service}
                 onChange={handleChange}
                 required
-                className="w-full px-4 py-3 bg-secondary border border-border rounded focus:outline-none focus:border-accent transition-colors"
+                className="w-full px-4 py-3 bg-cream border border-[rgba(26,58,46,0.11)] rounded-[10px] text-char focus:outline-none focus:border-pine transition-colors font-light"
               >
                 <option value="">-- Välj en tjänst --</option>
                 <optgroup label="Jobb & Karriär">
                   <option value="cv-skrivning">CV-skrivning</option>
-                  <option value="cv-omskrivning">Omskrivning av CV</option>
-                  <option value="personligt-brev">Personligt brev</option>
                   <option value="linkedin-optimering">LinkedIn-optimering</option>
-                  <option value="linkedin-banner">LinkedIn-banner (design)</option>
+                  <option value="personligt-brev">Personligt brev</option>
                 </optgroup>
                 <optgroup label="Texter & Copywriting">
                   <option value="textforbattring">Textförbättring</option>
-                  <option value="korrekturlasning">Korrekturläsning</option>
                   <option value="seo-texter">SEO-texter</option>
-                  <option value="produktbeskrivning">Produktbeskrivningar</option>
                 </optgroup>
                 <optgroup label="Design & Presentation">
-                  <option value="presentation">PowerPoint/Canva-presentation</option>
+                  <option value="presentation">Presentation</option>
                   <option value="pdf-design">PDF-design</option>
-                  <option value="visitkort">Digitalt visitkort</option>
-                </optgroup>
-                <optgroup label="AI-genererat innehål">
-                  <option value="ai-profilbild">AI-profilbild</option>
-                  <option value="ai-portratt">AI-porträtt</option>
-                  <option value="ai-illustrationer">AI-illustrationer</option>
-                </optgroup>
-                <optgroup label="Dokument & Filhantering">
-                  <option value="pdf-to-word">PDF → Word</option>
-                  <option value="word-to-pdf">Word → PDF</option>
-                  <option value="dokumentformatering">Dokumentformatering</option>
                 </optgroup>
               </select>
             </div>
 
             {/* Description */}
             <div>
-              <label className="block text-sm font-medium mb-2">
+              <label className="block text-[13px] font-medium text-char mb-3">
                 Beskriv dina behov *
               </label>
               <textarea
@@ -154,50 +144,45 @@ export default function Order() {
                 onChange={handleChange}
                 required
                 rows={6}
-                className="w-full px-4 py-3 bg-secondary border border-border rounded focus:outline-none focus:border-accent transition-colors resize-none"
-                placeholder="Berätta mer om dina specifika behov och eventuella särskilda önskemål..."
+                className="w-full px-4 py-3 bg-cream border border-[rgba(26,58,46,0.11)] rounded-[10px] text-char focus:outline-none focus:border-pine transition-colors resize-none font-light"
+                placeholder="Berätta mer om dina specifika behov..."
               />
             </div>
 
             {/* Submit Button */}
             <button
               type="submit"
-              className="w-full px-6 py-3 bg-accent text-background font-semibold rounded hover:opacity-90 transition-opacity"
+              className="w-full px-6 py-3.25 bg-pine text-cream font-medium rounded-full hover:opacity-90 transition-opacity text-[14px]"
             >
               Skicka beställning
             </button>
 
-            <p className="text-sm text-foreground/60 text-center">
+            <p className="text-[13px] font-light text-stone text-center">
               Vi svarar på alla beställningar inom 24 timmar på vardagar.
             </p>
           </form>
 
           {/* Info Cards */}
-          <div className="border-t border-border pt-12 grid grid-cols-1 md:grid-cols-3 gap-6">
-            <div className="bg-secondary border border-border p-6 rounded text-center">
-              <div className="text-3xl mb-3">⚡</div>
-              <h3 className="font-semibold mb-2">Snabb leverans</h3>
-              <p className="text-sm text-foreground/70">
-                De flesta tjänster levereras inom 24-48 timmar
-              </p>
-            </div>
-            <div className="bg-secondary border border-border p-6 rounded text-center">
-              <div className="text-3xl mb-3">✓</div>
-              <h3 className="font-semibold mb-2">Högkvalitativ</h3>
-              <p className="text-sm text-foreground/70">
-                Vi garanterar premium-kvalitet på alla tjänster
-              </p>
-            </div>
-            <div className="bg-secondary border border-border p-6 rounded text-center">
-              <div className="text-3xl mb-3">💰</div>
-              <h3 className="font-semibold mb-2">Prisvärd</h3>
-              <p className="text-sm text-foreground/70">
-                Konkurrenskraftiga priser utan dolda avgifter
-              </p>
-            </div>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+            {[
+              { icon: "⚡", title: "Snabb leverans", desc: "24-48 timmar" },
+              { icon: "✓", title: "Premium kvalitet", desc: "Garanterad excellens" },
+              { icon: "💰", title: "Prisvärd", desc: "Inga dolda avgifter" },
+            ].map((item, idx) => (
+              <div
+                key={idx}
+                className="bg-cream border border-[rgba(26,58,46,0.11)] rounded-[14px] p-6 text-center hover:border-pine transition-colors"
+              >
+                <div className="text-3xl mb-3">{item.icon}</div>
+                <h3 className="font-serif font-light text-char text-lg mb-1">
+                  {item.title}
+                </h3>
+                <p className="text-[13px] font-light text-stone">{item.desc}</p>
+              </div>
+            ))}
           </div>
         </div>
-      </div>
+      </section>
     </Layout>
   );
 }

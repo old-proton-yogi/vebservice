@@ -14,21 +14,25 @@ const NotFound = () => {
 
   return (
     <Layout>
-      <div className="min-h-screen flex items-center justify-center px-4">
+      <section className="min-h-[60vh] flex items-center justify-center px-12 bg-warm">
         <div className="text-center max-w-lg">
-          <div className="text-7xl font-bold text-accent mb-6">404</div>
-          <h1 className="text-4xl font-bold mb-4">Sidan kunde inte hittas</h1>
-          <p className="text-lg text-foreground/70 mb-8">
+          <div className="font-serif font-light text-[128px] text-pine leading-none mb-6">
+            404
+          </div>
+          <h1 className="font-serif font-light text-char text-[48px] mb-4 leading-tight">
+            Sidan kunde inte <em className="text-pine not-italic font-serif">hittas</em>
+          </h1>
+          <p className="text-[17px] font-light text-char leading-relaxed mb-8 max-w-md mx-auto">
             Sidan du letar efter finns inte. Det är möjligt att den har tagits bort eller att webbadressen är felaktig.
           </p>
           <Link
             to="/"
-            className="inline-block px-8 py-3 bg-accent text-background font-medium rounded hover:opacity-90 transition-opacity"
+            className="inline-flex items-center gap-2 px-7 py-3.25 bg-pine text-cream rounded-full text-[14px] font-medium hover:opacity-90 transition-opacity"
           >
-            Tillbaka till startsidan
+            Tillbaka till startsidan →
           </Link>
         </div>
-      </div>
+      </section>
     </Layout>
   );
 };
