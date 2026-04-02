@@ -111,17 +111,17 @@ export default function Layout({ children }: LayoutProps) {
                   href="https://instagram.com"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="w-8 h-8 bg-white/8 rounded-lg flex items-center justify-center hover:bg-white/14 transition-colors"
+                  className="w-8 h-8 bg-white/8 rounded-lg flex items-center justify-center hover:bg-white/14 transition-colors text-white/55 text-[11px] font-medium"
                 >
-                  <span className="text-white/55 text-xs">📷</span>
+                  In
                 </a>
                 <a
                   href="https://linkedin.com"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="w-8 h-8 bg-white/8 rounded-lg flex items-center justify-center hover:bg-white/14 transition-colors"
+                  className="w-8 h-8 bg-white/8 rounded-lg flex items-center justify-center hover:bg-white/14 transition-colors text-white/55 text-[11px] font-medium"
                 >
-                  <span className="text-white/55 text-xs">💼</span>
+                  Li
                 </a>
               </div>
             </div>

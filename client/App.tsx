@@ -15,6 +15,10 @@ import Order from "./pages/Order";
 import Contact from "./pages/Contact";
 import JobbKarjar from "./pages/services/JobbKarjar";
 import TextCopywriting from "./pages/services/TextCopywriting";
+import DesignPresentation from "./pages/services/DesignPresentation";
+import AIContent from "./pages/services/AIContent";
+import Dokument from "./pages/services/Dokument";
+import Smaforetag from "./pages/services/Smaforetag";
 import CVSkrivning from "./pages/services/CVSkrivning";
 import LinkedInOptimering from "./pages/services/LinkedInOptimering";
 import NotFound from "./pages/NotFound";
@@ -33,6 +37,10 @@ const App = () => (
           <Route path="/services" element={<Services />} />
           <Route path="/services/jobb-karriar" element={<JobbKarjar />} />
           <Route path="/services/texter-copywriting" element={<TextCopywriting />} />
+          <Route path="/services/design-presentation" element={<DesignPresentation />} />
+          <Route path="/services/ai-content" element={<AIContent />} />
+          <Route path="/services/dokument" element={<Dokument />} />
+          <Route path="/services/smaforetag" element={<Smaforetag />} />
           <Route path="/services/cv-skrivning" element={<CVSkrivning />} />
           <Route path="/services/linkedin-optimering" element={<LinkedInOptimering />} />
           <Route path="/pricing" element={<Pricing />} />

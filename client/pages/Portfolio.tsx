@@ -2,12 +2,12 @@ import Layout from "@/components/Layout";
 
 export default function Portfolio() {
   const portfolioItems = [
-    { title: "CV-projekt", category: "Jobb & Karriär", icon: "📋" },
-    { title: "LinkedIn-profil", category: "Jobb & Karriär", icon: "📱" },
-    { title: "Företagstexter", category: "Copywriting", icon: "✍️" },
-    { title: "Presentationer", category: "Design", icon: "🎨" },
-    { title: "AI-porträtt", category: "AI-innehål", icon: "🤖" },
-    { title: "Produktbeskrivning", category: "Copywriting", icon: "📦" },
+    { title: "CV-projekt", category: "Jobb & Karriär", symbol: "◆" },
+    { title: "LinkedIn-profil", category: "Jobb & Karriär", symbol: "○" },
+    { title: "Företagstexter", category: "Copywriting", symbol: "★" },
+    { title: "Presentationer", category: "Design", symbol: "▢" },
+    { title: "AI-porträtt", category: "AI-innehål", symbol: "◈" },
+    { title: "Produktbeskrivning", category: "Copywriting", symbol: "◊" },
   ];
 
   return (
@@ -35,8 +35,8 @@ export default function Portfolio() {
                 className="group bg-cream border border-[rgba(26,58,46,0.11)] rounded-[18px] overflow-hidden hover:shadow-lg hover:border-pine transition-all duration-300 cursor-pointer"
               >
                 {/* Image Placeholder */}
-                <div className="bg-gradient-to-br from-mist/40 to-sage/30 h-48 flex items-center justify-center text-5xl group-hover:from-mist/60 group-hover:to-sage/50 transition-colors">
-                  {item.icon}
+                <div className="bg-gradient-to-br from-mist/40 to-sage/30 h-48 flex items-center justify-center text-6xl font-serif font-light text-pine/60 group-hover:from-mist/60 group-hover:to-sage/50 group-hover:text-pine/80 transition-colors">
+                  {item.symbol}
                 </div>
 
                 {/* Content */}

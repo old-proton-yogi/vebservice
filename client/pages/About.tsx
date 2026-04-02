@@ -42,17 +42,17 @@ export default function About() {
             {/* Values Cards */}
             <div className="space-y-4">
               {[
-                { title: "Kvalitet", emoji: "⭐", desc: "Vi levererar alltid bästa möjliga resultat utan kompromiss" },
-                { title: "Ärlighet", emoji: "✓", desc: "Transparenta priser och tydlig kommunikation från början" },
-                { title: "Snabbhet", emoji: "⚡", desc: "Snabb leverans utan att offra kvalitet" },
-                { title: "Fokus", emoji: "🎯", desc: "Vi lyssnar på dina behov och anpassar våra tjänster" },
+                { title: "Kvalitet", symbol: "★", desc: "Vi levererar alltid bästa möjliga resultat utan kompromiss" },
+                { title: "Ärlighet", symbol: "◆", desc: "Transparenta priser och tydlig kommunikation från början" },
+                { title: "Snabbhet", symbol: "→", desc: "Snabb leverans utan att offra kvalitet" },
+                { title: "Fokus", symbol: "○", desc: "Vi lyssnar på dina behov och anpassar våra tjänster" },
               ].map((value, idx) => (
                 <div
                   key={idx}
                   className="bg-cream border border-[rgba(26,58,46,0.11)] rounded-[18px] p-8 hover:border-pine transition-colors"
                 >
                   <div className="flex items-start gap-4">
-                    <div className="text-[28px] flex-shrink-0">{value.emoji}</div>
+                    <div className="text-[32px] font-serif font-light text-pine flex-shrink-0 leading-none">{value.symbol}</div>
                     <div>
                       <h3 className="font-serif font-light text-char text-lg mb-1">
                         {value.title}

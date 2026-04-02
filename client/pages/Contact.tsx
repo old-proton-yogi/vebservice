@@ -133,12 +133,13 @@ export default function Contact() {
             <div className="space-y-6">
               {/* Email */}
               <div className="bg-cream border border-[rgba(26,58,46,0.11)] rounded-[14px] p-6 hover:border-pine transition-colors">
-                <p className="text-[11px] font-medium letter-spacing uppercase text-sage mb-3">
+                <div className="text-[20px] font-serif font-light text-pine mb-3">✉</div>
+                <p className="text-[11px] font-medium letter-spacing uppercase text-sage mb-2">
                   E-post
                 </p>
                 <a
                   href="mailto:info@vebservice.se"
-                  className="text-pine hover:text-pinemid transition-colors break-all font-light text-[15px]"
+                  className="text-pine hover:text-pinemid transition-colors break-all font-light text-[14px]"
                 >
                   info@vebservice.se
                 </a>
@@ -146,22 +147,24 @@ export default function Contact() {
 
               {/* Phone */}
               <div className="bg-cream border border-[rgba(26,58,46,0.11)] rounded-[14px] p-6 hover:border-pine transition-colors">
-                <p className="text-[11px] font-medium letter-spacing uppercase text-sage mb-3">
+                <div className="text-[20px] font-serif font-light text-pine mb-3">◆</div>
+                <p className="text-[11px] font-medium letter-spacing uppercase text-sage mb-2">
                   Telefon
                 </p>
                 <a
                   href="tel:+46701234567"
-                  className="text-pine hover:text-pinemid transition-colors font-light text-[15px] block mb-3"
+                  className="text-pine hover:text-pinemid transition-colors font-light text-[14px] block mb-2"
                 >
                   +46 (0)70 123 45 67
                 </a>
-                <p className="text-[13px] font-light text-stone">
+                <p className="text-[12px] font-light text-stone">
                   Vardagar 09:00 - 17:00
                 </p>
               </div>
 
               {/* Social Media */}
               <div className="bg-cream border border-[rgba(26,58,46,0.11)] rounded-[14px] p-6 hover:border-pine transition-colors">
+                <div className="text-[20px] font-serif font-light text-pine mb-3">★</div>
                 <p className="text-[11px] font-medium letter-spacing uppercase text-sage mb-3">
                   Sociala medier
                 </p>
@@ -170,7 +173,7 @@ export default function Contact() {
                     href="https://instagram.com"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="block text-pine hover:text-pinemid transition-colors text-[14px] font-light"
+                    className="block text-pine hover:text-pinemid transition-colors text-[13px] font-light"
                   >
                     Instagram →
                   </a>
@@ -178,7 +181,7 @@ export default function Contact() {
                     href="https://linkedin.com"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="block text-pine hover:text-pinemid transition-colors text-[14px] font-light"
+                    className="block text-pine hover:text-pinemid transition-colors text-[13px] font-light"
                   >
                     LinkedIn →
                   </a>
@@ -187,10 +190,11 @@ export default function Contact() {
 
               {/* Hours */}
               <div className="bg-cream border border-[rgba(26,58,46,0.11)] rounded-[14px] p-6 hover:border-pine transition-colors">
+                <div className="text-[20px] font-serif font-light text-pine mb-3">→</div>
                 <p className="text-[11px] font-medium letter-spacing uppercase text-sage mb-3">
                   Öppettider
                 </p>
-                <div className="space-y-2 text-[14px] font-light text-char">
+                <div className="space-y-1.5 text-[13px] font-light text-char">
                   <p>
                     <span className="font-medium">Mån-Fre:</span> 09:00 - 17:00
                   </p>

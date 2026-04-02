@@ -29,21 +29,21 @@ export default function Index() {
       title: "Jobb & Karriär",
       description: "CV-skrivning, LinkedIn-optimering och karriärcoaching",
       href: "/services/jobb-karriar",
-      icon: "📋",
+      symbol: "◆",
       number: "01",
     },
     {
       title: "Texter & Copywriting",
       description: "Professionell textskrivning och innehållsskapande",
       href: "/services/texter-copywriting",
-      icon: "✍️",
+      symbol: "★",
       number: "02",
     },
     {
       title: "Design & Presentation",
       description: "Moderna presentationer och digitala mallar",
       href: "/services/design-presentation",
-      icon: "🎨",
+      symbol: "▢",
       number: "03",
     },
   ];
@@ -122,12 +122,12 @@ export default function Index() {
                 </div>
                 <div className="flex items-center gap-3">
                   <div className="flex">
-                    <div className="w-8 h-8 rounded-full border-2 border-pine bg-sage text-pine font-semibold text-[10px] flex items-center justify-center -ml-0">A</div>
-                    <div className="w-8 h-8 rounded-full border-2 border-pine bg-sage text-pine font-semibold text-[10px] flex items-center justify-center -ml-2">B</div>
-                    <div className="w-8 h-8 rounded-full border-2 border-pine bg-sage text-pine font-semibold text-[10px] flex items-center justify-center -ml-2">C</div>
+                    <div className="w-8 h-8 rounded-full border-2 border-white/30 bg-sage/40 text-cream font-semibold text-[9px] flex items-center justify-center -ml-0">V</div>
+                    <div className="w-8 h-8 rounded-full border-2 border-white/30 bg-sage/40 text-cream font-semibold text-[9px] flex items-center justify-center -ml-2">E</div>
+                    <div className="w-8 h-8 rounded-full border-2 border-white/30 bg-sage/40 text-cream font-semibold text-[9px] flex items-center justify-center -ml-2">B</div>
                   </div>
                   <div className="text-[11px] text-white/65">
-                    <strong className="block text-cream text-[13px]">VEBSERVICE Team</strong>
+                    <strong className="block text-cream text-[13px]">VEBSERVICE</strong>
                     <span>Premium experience</span>
                   </div>
                 </div>
@@ -135,7 +135,7 @@ export default function Index() {
             </div>
 
             {/* Floating Cards */}
-            <div className="absolute top-7 -left-8 bg-warm rounded-[14px] shadow-lg p-[19px] min-w-[165px] animate-pulse">
+            <div className="absolute top-7 -left-8 bg-warm rounded-[14px] shadow-lg p-[19px] min-w-[165px] hover:shadow-xl transition-shadow">
               <div className="text-[10px] font-medium letter-spacing uppercase text-stone mb-1.5">Tjänster</div>
               <div className="font-serif font-light text-[27px] text-pine mb-2">50+</div>
               <div className="flex gap-0.75">
@@ -173,8 +173,8 @@ export default function Index() {
                 </div>
 
                 {/* Icon */}
-                <div className="w-12 h-12 bg-mist rounded-[12px] flex items-center justify-center mb-6 text-2xl">
-                  {service.icon}
+                <div className="w-12 h-12 bg-mist rounded-[12px] flex items-center justify-center mb-6 text-xl font-serif font-light text-pine">
+                  {service.symbol}
                 </div>
 
                 {/* Content */}
@@ -239,6 +239,68 @@ export default function Index() {
                 </div>
               ))}
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Testimonials Section */}
+      <section className="py-20 px-12 bg-pine text-cream">
+        <div className="max-w-7xl mx-auto">
+          <div className="mb-16">
+            <div className="inline-block text-[11px] font-medium letter-spacing uppercase text-gold mb-4">Kundrecensioner</div>
+            <h2 className="font-serif font-light text-[48px] mb-4 leading-tight">
+              Vad våra kunder <em className="text-gold not-italic font-serif">säger</em>
+            </h2>
+          </div>
+
+          {/* Testimonials Grid */}
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+            {/* Featured Testimonial */}
+            <div className="bg-gold text-char rounded-[16px] p-8 md:row-span-2 flex flex-col justify-between">
+              <div>
+                <div className="text-5xl font-serif font-light mb-4 text-char/25">"</div>
+                <p className="font-serif font-light text-xl italic leading-relaxed mb-6">
+                  VEBSERVICE har gjort min professionella presentation på nästa nivå. Deras CV-skrivning och LinkedIn-optimering var helt enkelt utmärkt.
+                </p>
+              </div>
+              <div>
+                <p className="font-medium text-sm">Anna R., Stockholm</p>
+                <p className="text-[12px] text-char/65">Consultant, Tech Company</p>
+              </div>
+            </div>
+
+            {/* Regular Testimonials */}
+            {[
+              {
+                quote: "Snabb, professionell och väldigt nöjd med resultatet. Rekommenderas varmt!",
+                author: "Erik M., Göteborg",
+                role: "Freelancer",
+              },
+              {
+                quote: "Besten hjälp med mitt CV. Det öppnade många nya möjligheter för mig.",
+                author: "Sara L., Malmö",
+                role: "Marketing Manager",
+              },
+              {
+                quote: "Utmärkt service och snabb leverans. Mycket nöjd med mitt nya CV och LinkedIn-profil.",
+                author: "Lars K., Uppsala",
+                role: "Business Owner",
+              },
+            ].map((testimonial, idx) => (
+              <div
+                key={idx}
+                className="bg-white/7 border border-white/10 rounded-[16px] p-6 hover:bg-white/10 transition-colors"
+              >
+                <div className="text-4xl font-serif font-light mb-3 text-gold/60">"</div>
+                <p className="font-serif font-light italic text-[15px] leading-relaxed mb-4">
+                  {testimonial.quote}
+                </p>
+                <div>
+                  <p className="font-medium text-[13px]">{testimonial.author}</p>
+                  <p className="text-[11px] text-white/50">{testimonial.role}</p>
+                </div>
+              </div>
+            ))}
           </div>
         </div>
       </section>

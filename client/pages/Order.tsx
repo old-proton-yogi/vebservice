@@ -165,15 +165,15 @@ export default function Order() {
           {/* Info Cards */}
           <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
             {[
-              { icon: "⚡", title: "Snabb leverans", desc: "24-48 timmar" },
-              { icon: "✓", title: "Premium kvalitet", desc: "Garanterad excellens" },
-              { icon: "💰", title: "Prisvärd", desc: "Inga dolda avgifter" },
+              { symbol: "→", title: "Snabb leverans", desc: "24-48 timmar" },
+              { symbol: "✓", title: "Premium kvalitet", desc: "Garanterad excellens" },
+              { symbol: "◆", title: "Prisvärd", desc: "Inga dolda avgifter" },
             ].map((item, idx) => (
               <div
                 key={idx}
                 className="bg-cream border border-[rgba(26,58,46,0.11)] rounded-[14px] p-6 text-center hover:border-pine transition-colors"
               >
-                <div className="text-3xl mb-3">{item.icon}</div>
+                <div className="text-3xl font-serif font-light text-pine mb-3">{item.symbol}</div>
                 <h3 className="font-serif font-light text-char text-lg mb-1">
                   {item.title}
                 </h3>
